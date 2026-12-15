@@ -5,21 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Assistant</title>
     <style>
-        body { font-family: sans-serif; padding: 20px; }
+        body { font-family: sans-serif; \
+               padding: 20px; line-height: 1.6; }
         h1 { color: #333; }
-        .feature-box { border: 1px solid #ccc; padding: 15px; margin-top: 10px; }
+        .feature-box { border: 1px solid #ccc; \
+                       padding: 15px; margin-top: 15px; \
+                       border-radius: 8px; }
+        input[type="text"] { width: 70%; padding: 8px; }
+        button { padding: 8px 15px; background: #2ea043; \
+                 color: white; border: none; cursor: pointer; }
+        ul { padding-left: 20px; }
     </style>
 </head>
 <body>
     <h1>Student Assistant</h1>
+
     <div class="feature-box">
         <h3>Today's Schedule</h3>
         <p>No classes listed yet.</p>
     </div>
+
     <div class="feature-box">
         <h3>Quick Notes</h3>
-        <p>Add your study notes here.</p>
+        <input type="text" id="noteInput" placeholder="Write a note...">
+        <button onclick="addNote()">Add</button>
+        <ul id="notesList"></ul>
     </div>
+
+    <script>
+        function addNote() {
+            const input = document.getElementById('noteInput');
+            const noteText = input.value.trim();
+            if (noteText) {
+                const li = document.createElement('li');
+                li.textContent = noteText;
+                document.getElementById('notesList').appendChild(li);
+                input.value = '';
+            }
+        }
+    </script>
 </body>
 </html>
-
