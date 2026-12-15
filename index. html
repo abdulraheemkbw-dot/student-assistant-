@@ -5,24 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Assistant</title>
     <style>
-        body { font-family: sans-serif; \
-               padding: 20px; line-height: 1.6; }
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
         h1 { color: #333; }
-        .feature-box { border: 1px solid #ccc; \
-                       padding: 15px; margin-top: 15px; \
-                       border-radius: 8px; }
+        .feature-box { border: 1px solid #ccc; padding: 15px; margin-top: 15px; border-radius: 8px; }
         input[type="text"] { width: 70%; padding: 8px; }
-        button { padding: 8px 15px; background: #2ea043; \
-                 color: white; border: none; cursor: pointer; }
+        button { padding: 8px 15px; background: #2ea043; color: white; border: none; cursor: pointer; }
         ul { padding-left: 20px; }
+        .schedule-item { margin-bottom: 5px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
     </style>
 </head>
 <body>
+
     <h1>Student Assistant</h1>
 
     <div class="feature-box">
         <h3>Today's Schedule</h3>
-        <p>No classes listed yet.</p>
+        <div id="scheduleList">
+            <div class="schedule-item"><strong>9:00 AM:</strong> Mathematics</div>
+            <div class="schedule-item"><strong>11:00 AM:</strong> Physics Lecture</div>
+            <div class="schedule-item"><strong>2:00 PM:</strong> Library Study</div>
+        </div>
     </div>
 
     <div class="feature-box">
