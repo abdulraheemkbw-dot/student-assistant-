@@ -1,2 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Assistant</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        h1 { color: #333; }
+        .feature-box { border: 1px solid #ccc; padding: 15px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Student Assistant</h1>
+    <div class="feature-box">
+        <h3>Today's Schedule</h3>
+        <p>No classes listed yet.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Quick Notes</h3>
+        <p>Add your study notes here.</p>
+    </div>
+</body>
+</html>
 
-<html><body><h1>Student Assistant</h1></body></html>
